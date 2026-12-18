@@ -1,0 +1,6 @@
+
+# Gizli anahtarlar asla commit edilmez
+.env
+.env.*
+!.env.example
+*.pem
